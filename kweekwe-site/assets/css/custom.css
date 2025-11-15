@@ -1,0 +1,36 @@
+/* Kweekwe Logistics - Bootstrap Overrides */
+:root {
+  --brand-primary: #0a3d62; /* deep blue */
+  --brand-accent: #f5a623; /* warm amber */
+  --brand-dark: #06263d;
+  --brand-light: #f7f9fc;
+  --text: #1f2a37;
+}
+
+body { color: var(--text); background: var(--brand-light); }
+
+.navbar { box-shadow: 0 2px 10px rgba(129, 118, 118, 0.05); }
+.navbar-dark { background: var(--brand-primary) !important; }
+.navbar .nav-link.active { color: var(--brand-accent) !important; }
+
+.btn-brand { background: var(--brand-accent); border-color: var(--brand-accent); color: #1f2937; }
+.btn-brand:hover { background: #e09112; border-color: #e09112; color: #111827; }
+
+.hero {
+  background: linear-gradient(135deg, var(--brand-primary), var(--brand-dark));
+  color: white;
+  padding: 6rem 0 5rem;
+}
+.hero .lead { opacity: 0.95; }
+
+.section-title { color: var(--brand-primary); }
+
+.card-icon { font-size: 2rem; color: var(--brand-primary); }
+
+footer { background: #0b2b45; color: #cbd5e1; }
+footer a { color: #f5a623; text-decoration: none; }
+footer a:hover { text-decoration: underline; }
+
+/* Utilities */
+.bg-light-brand { background: #f3f6fb; }
+.text-accent { color: var(--brand-accent) !important; }
